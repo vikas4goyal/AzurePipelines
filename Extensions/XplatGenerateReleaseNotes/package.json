@@ -11,14 +11,14 @@
         "ncp": "^2.0.0",
         "path": "^0.12.7",
         "rimraf": "^2.6.2",
-        "semver": "^5.5.0",
-        "shelljs": "^0.8.1",
+        "semver": "^5.7.3",
+        "shelljs": "^0.8.5",
         "tslint": "^5.9.1",
         "typescript": "^2.8.1",
         "validator": "^9.4.1"
     },
     "dependencies": {
         "child_process": "^1.0.2",
-        "handlebars": "^4.7.7"
+        "handlebars": "^4.7.10"
     }
 }
